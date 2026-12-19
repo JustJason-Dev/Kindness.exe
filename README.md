@@ -1,4 +1,4 @@
-# Kindness.exe v1.0.0
+# Kindness.exe v1.1.0
 Static website, no build step or paid dependencies.
 
 1. Create a public GitHub repository named Kindness.exe.
@@ -8,3 +8,6 @@ Static website, no build step or paid dependencies.
 5. Open the URL GitHub provides.
 
 Application links: ChittyChat uses the previously supplied address. SkillLoft and Justin's Book use GitHub repository search links until their exact live URLs are confirmed. Edit the apps array in app.js to replace these. No live URL verification or browser rendering test was performed. The site is not published. Review biographical copy before publication. Feedback directs visitors to GitHub rather than an unconfigured form. No analytics or external libraries. Preferences are saved locally.
+
+## Digital Aurora update
+Original local SVG artwork in aurora.svg; keep it alongside index.html, style.css and app.js.
