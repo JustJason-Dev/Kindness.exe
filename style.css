@@ -9,3 +9,6 @@ header{flex-wrap:wrap;gap:12px}header nav{flex-wrap:wrap;justify-content:center;
 body.contrast .eyebrow,body.contrast .terminal,body.contrast .motto,body.contrast header nav a[aria-current=page]{color:#ffd45a}body.contrast .panel{border:2px solid white}body.light .terminal{color:#85340a}h1 em{display:block}#preferences{z-index:20} @media(max-width:600px){h1{font-size:2.5rem}.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}header{position:relative}.portrait{max-width:100%}}
 
 .appcard .app-icon{display:block;width:clamp(100px, 13vw, 144px);height:clamp(100px, 13vw, 144px);object-fit:contain;margin:0 0 1rem;filter:drop-shadow(0 8px 16px rgba(0,0,0,.25));}
+
+.home-appcard > img.app-icon { display:block; width:144px; height:144px; max-width:100%; object-fit:contain; }
+.home-appcard > .appsymbol { display:none; }
